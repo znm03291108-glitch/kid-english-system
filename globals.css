@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { background: #fff7ed; }
+.kid-card { @apply rounded-kid bg-white shadow-sm border border-orange-100; }
+.kid-btn { @apply rounded-2xl px-5 py-3 font-bold shadow-sm active:scale-95 transition; }
